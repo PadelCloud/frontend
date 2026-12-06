@@ -1,0 +1,11 @@
+# Para que GitHub exija su aprobación hay que activar "Require review from Code Owners"
+# en la protección de main y dev.
+
+# Parte común (src/ salvo features, docs comunes, CLAUDE.md): cualquiera del equipo
+*                                   @Jesus-Pons @estlopper @angelmanuelferrer @mregidorgarcia @AlbertoValenzuelaMunoz1 @jRodSal @jesvii @Juanramire
+
+# Pantallas de cada pareja
+/src/features/jugadores/            @Jesus-Pons @estlopper
+/src/features/clubes/               @angelmanuelferrer @mregidorgarcia
+/src/features/reservas/             @AlbertoValenzuelaMunoz1 @jRodSal
+/src/features/partidos/             @jesvii @Juanramire

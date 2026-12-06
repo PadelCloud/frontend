@@ -1,10 +1,12 @@
 # Frontend de PadelCloud
 
+Este repositorio tiene también la **documentación común** del proyecto: [CLAUDE.md](CLAUDE.md) y [docs/](docs/) (entregas, guía de estilo y mockup). Cada servicio está en el repositorio de su pareja: [jugadores](https://github.com/PadelCloud/jugadores) (P1) · [clubes](https://github.com/PadelCloud/clubes) (P2) · [reservas](https://github.com/PadelCloud/reservas) (P3) · [partidos](https://github.com/PadelCloud/partidos) (P4).
+
 Un único frontend en **React + Vite + React Router**. Solo habla con el **API Gateway** (`/api/v1/...`) y envía el JWT que emite Jugadores.
 
 - **Parte común** (todo `src/` salvo `src/features/`): router, layout, login, cliente HTTP con el token, toggles por plan y componentes base. La mantiene todo el equipo.
 - **Pantallas de cada servicio** en `src/features/<servicio>/`: cada una es de su pareja (CODEOWNERS). Una pareja no toca la carpeta de otra.
-- Guía de estilo: [docs/frontend/README.md §5](../docs/frontend/README.md#5-guía-de-estilo). Referencia visual de todas las pantallas: [mockup](../docs/frontend/mockup/).
+- Guía de estilo: [docs/frontend/README.md §5](docs/frontend/README.md#5-guía-de-estilo). Referencia visual de todas las pantallas: [mockup](docs/frontend/mockup/).
 
 ## Arrancar
 
@@ -78,7 +80,7 @@ src/
    };
    ```
 
-2. Llama a tu servicio con el cliente común: `api.get('/reservas', { query })`, `api.post(...)`. Añade el token, el `X-Request-Id` y lanza `ApiError` con el formato de [comunicacion.md §4](../docs/entregas/01-diseno/comunicacion.md#4-errores). Muéstralo con `<ErrorNotice error={err} />`: los errores de plan proponen mejorar de plan.
+2. Llama a tu servicio con el cliente común: `api.get('/reservas', { query })`, `api.post(...)`. Añade el token, el `X-Request-Id` y lanza `ApiError` con el formato de [comunicacion.md §4](docs/entregas/01-diseno/comunicacion.md#4-errores). Muéstralo con `<ErrorNotice error={err} />`: los errores de plan proponen mejorar de plan.
 3. Para trabajar sin backend, crea `src/features/<servicio>/mocks.js` con tus manejadores (mira [clubes/mocks.js](src/features/clubes/mocks.js)). Solo se cargan con `VITE_USE_MOCKS=true`.
 4. Oculta o bloquea lo que depende del plan del club con `<PlanGate plan={club.plan} feature="cancelacionLluvia">`. Es solo interfaz: la comprobación de verdad la hace tu servicio con SPACE.
 5. Estilos propios en `src/features/<servicio>/<servicio>.css`, usando los tokens (`var(--court)`, `var(--ball)`…) y las clases base (`.card`, `.btn`, `.chip`…).
