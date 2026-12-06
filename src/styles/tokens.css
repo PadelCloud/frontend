@@ -1,0 +1,54 @@
+/* Tokens de diseño de PadelCloud (guía de estilo: docs/frontend/README.md §5).
+   Mundo: la pista. Césped azul, líneas blancas y pelota amarilla como acento. */
+
+:root {
+  --ink: #0d1b2e;
+  --ink-2: #3e4c63;
+  --ink-3: #5f6b83;
+  --ground: #f1f3f7;
+  --surface: #ffffff;
+  --surface-2: #f7f8fb;
+  --line: #e1e5ec;
+  --line-2: #cbd2dd;
+
+  --court: #1c44c4;
+  --court-deep: #12318f;
+  --court-ink: #0b2370;
+  --court-soft: #e9eefc;
+  --court-line: rgba(255, 255, 255, 0.6);
+
+  --ball: #ddf247;
+  --ball-deep: #b9d21c;
+  --ball-ink: #2c3600;
+
+  --rain: #0a7fa6;
+  --rain-soft: #e1f3f9;
+  --ok: #157a55;
+  --ok-soft: #e2f3eb;
+  --warn: #9a5a00;
+  --warn-soft: #fbf0dc;
+  --bad: #b8322a;
+  --bad-soft: #fbe7e4;
+
+  --turf-blue: #1c44c4;
+  --turf-green: #1f7a52;
+  --turf-clay: #b4532f;
+  --turf-teal: #0f6f7a;
+
+  --r: 14px;
+  --r-sm: 10px;
+  --r-xs: 7px;
+
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  --shadow-1: 0 1px 2px rgba(13, 27, 46, 0.05), 0 6px 16px -8px rgba(13, 27, 46, 0.12);
+  --shadow-2: 0 2px 6px rgba(13, 27, 46, 0.06), 0 22px 48px -18px rgba(13, 27, 46, 0.28);
+
+  --font: "Archivo", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --sidebar: 252px;
+  --z-nav: 30;
+  --z-drawer: 40;
+  --z-toast: 60;
+}
